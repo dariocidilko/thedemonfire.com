@@ -11,6 +11,7 @@
    --------------------------------------------------------------------------------------------------------- */
 
 const LATEST = [
+{Year: "2026", Title: "Get Up", Type: "Single", Url: "https://open.spotify.com/album/3dFsxTI7zKJ0Co7EfJvEGH" },
 {Year: "2026", Title: "Get Paid", Type: "Single", Url: "https://open.spotify.com/album/0WMWQ0eSU1CzSJs0ORyNeY" },
 {Year: "2026", Title: "You Don't Know Me", Type: "Single", Url: "https://open.spotify.com/album/10hmN6uo5ye9hXQGIAe32P" },
 {Year: "2026", Title: "Pride", Type: "Single", Url: "https://open.spotify.com/album/18V8AenEQSSzMJe7mI5YkM" },
